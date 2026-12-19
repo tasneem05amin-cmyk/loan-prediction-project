@@ -16,3 +16,16 @@ python3 src/clean_loan.py
 python3 src/eda_loan.py
 python3 src/train_model.py
 python3 src/build_summary.py
+
+## Notebook
+- `notebooks/loan_prediction.ipynb` — Executed end-to-end with `nbconvert` (data quality table, `ColumnTransformer` pipeline, `StratifiedKFold`, and baseline comparison).
+
+## Model Results (Test Set, n = 123)
+| Model | CV Acc (Mean) | Test Acc | F1 (Y) | F1 (N) |
+| --- | --- | --- | --- | --- |
+| KNN (baseline, k=5) | 0.7698 | 0.8699 | 0.9130 | 0.7419 |
+| LogisticRegression (balanced) | 0.7290 | 0.8293 | 0.8772 | 0.7200 |
+| RandomForest (balanced) | 0.7392 | 0.7967 | 0.8555 | 0.6575 |
+
+Confusion Matrix (`LogisticRegression balanced`): `[[27, 11], [10, 75]]` (N recall: 0.71, Y recall: 0.88).
+
