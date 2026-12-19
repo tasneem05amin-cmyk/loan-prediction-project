@@ -1,0 +1,3 @@
+Model,Accuracy,Recall_N (Rejected),F1_Y (Approved),TN,FP,FN,TP
+LogisticRegression,0.8618,0.5789,0.9081,22,16,1,84
+RandomForest,0.7967,0.6316,0.8555,24,14,11,74
